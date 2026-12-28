@@ -18,9 +18,7 @@ jobs:
       - name: Step Two
         run: echo "this is second step"
       - name: REASON
-        env:
-          REASON: ${{ inputs.reason }}
-        run: echo "$REASON"
+        run: echo "${{inputs.reason}}"
       - name: All Steps
         run: |
           echo "These are remaining Steps"
