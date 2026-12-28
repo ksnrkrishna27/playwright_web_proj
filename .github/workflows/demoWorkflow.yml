@@ -1,5 +1,7 @@
 name: Playwright Demo Workflow
 on:
+  push:
+    branches: [demo_workflow]
   workflow_dispatch:
     inputs:
       reason:
