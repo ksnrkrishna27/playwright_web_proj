@@ -1,0 +1,12 @@
+name: Playwright Demo Workflow
+
+jobs:
+  steps:
+    - name: Step One
+      run: echo "Hi, this is first step"
+    - name: Step Two
+      run: echo "this is second step"
+    - name: All Steps
+      run: |
+        echo "These are remaining Steps"
+        echo "Bye see you"
