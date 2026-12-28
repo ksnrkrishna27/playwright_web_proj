@@ -1,5 +1,4 @@
 name: Playwright Demo Workflow
-
 jobs:
   steps:
     - name: Step One
