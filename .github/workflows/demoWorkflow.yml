@@ -8,6 +8,7 @@ on:
         required: true
 jobs:
   demoWorkflow:
+    runs-on: ubuntu-latest
     steps:
       - name: Step One
         run: echo "Hi, this is first step"
