@@ -1,4 +1,11 @@
 name: Playwright Demo Workflow
+on:
+  workflow_dispatch:
+    inputs:
+      reason:
+        description: "Give me the reason to tigger this workflow"
+        type: string
+        required: true
 jobs:
   steps:
     - name: Step One
