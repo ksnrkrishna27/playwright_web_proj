@@ -8,12 +8,15 @@ on:
         required: true
 jobs:
   demoWorkflow:
+    timeout-minutes: 60
     runs-on: ubuntu-latest
     steps:
       - name: Step One
         run: echo "Hi, this is first step"
       - name: Step Two
         run: echo "this is second step"
+      - name: REASON
+        run: echo ${{inputs.reason}}
       - name: All Steps
         run: |
           echo "These are remaining Steps"
