@@ -30,6 +30,7 @@ on:
         type: number
 jobs:
   test:
+    environment: ${{ inputs.Environment }}
     timeout-minutes: 60
     runs-on: ubuntu-latest
     steps:
@@ -49,7 +50,9 @@ jobs:
             --workers=${{ inputs.workers }} \
             --project=${{ inputs.Browser }}
         env:
-          TEST_ENV: ${{ inputs.Environment }}
+          ENV: ${{ inputs.Environment }}
+          USER1_USERNAME: ${{ secrets.USER1_USERNAME }}
+          USER1_PASSWORD: ${{ secrets.USER1_PASSWORD }}
 
       - name: Upload Playwright report
         if: ${{ !cancelled() }}
