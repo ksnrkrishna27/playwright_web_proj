@@ -4,7 +4,7 @@ import dotenv from "dotenv";
 
 dotenv.config({ path: path.resolve(process.cwd(), ".env") });
 
-const envName = (process.env.ENV || "SIT").toUpperCase();
+const envName = (process.env.ENV || "sit").toLowerCase();
 
 const envFilePath = path.resolve(__dirname, `env.${envName}.json`);
 
